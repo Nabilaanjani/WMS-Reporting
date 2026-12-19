@@ -1,6 +1,6 @@
 # WMS Reporting System
 
-A web-based **Warehouse Management System (WMS) Reporting Module** yang dirancang untuk mendukung aktivitas pelaporan dan pemantauan gudang melalui dashboard terintegrasi. Aplikasi ini menyediakan fitur pemantauan inventory, transaction reporting, pengelolaan report filters, serta export data laporan.
+A web-based **Warehouse Management System (WMS) Reporting Module** yang dirancang untuk mendukung aktivitas pelaporan dan pemantauan gudang melalui dashboard terintegrasi. Modul Reporting ini menyediakan fitur pemantauan inventory, transaction reporting, pengelolaan report filters, serta export data laporan.
 
 Project ini dikembangkan sebagai bagian dari mata kuliah **System Development and Implementation** dengan mengimplementasikan frontend berbasis React, backend menggunakan Node.js dan Express, serta MySQL sebagai database utama.
 
