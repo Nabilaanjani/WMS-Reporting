@@ -500,7 +500,7 @@ Selain proses update, aplikasi juga mengimplementasikan proses deletion dengan a
 
 ## 11. Author
 
-**Nabila Anjani**
+**Nabila Anjani Robi'atul Adawiyah [6026261014]**
 
 Dikembangkan sebagai individual project untuk mata kuliah System Development and Implementation.
 
