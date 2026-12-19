@@ -112,10 +112,31 @@ const updateSavedFilter = async (filterId, filterData) => {
   return await getSavedFilterById(filterId);
 };
 
+// Delete saved report filter
+const deleteSavedFilter = async (filterId) => {
+  // Check whether the filter exists
+  const existingFilter = await getSavedFilterById(filterId);
+
+  if (!existingFilter) {
+    return null;
+  }
+
+  // Delete the filter from database
+  await db.query(
+    `DELETE FROM saved_report_filters
+     WHERE filter_id = ?`,
+    [filterId]
+  );
+
+  // Return deleted filter information
+  return existingFilter;
+};
+
 // Export functions
 module.exports = {
   getAllSavedFilters,
   getSavedFilterById,
   createSavedFilter,
-  updateSavedFilter
+  updateSavedFilter,
+  deleteSavedFilter
 };

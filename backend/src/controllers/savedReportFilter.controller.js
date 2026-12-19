@@ -1,5 +1,6 @@
 const savedReportFilterService = require("../services/savedReportFilter.service");
 const filterValidationService = require("../services/filterValidation.service");
+const deleteSavedReportFilterProcess = require("../services/deleteSavedReportFilter.process.service");
 
 // Get all saved report filters
 const getAllSavedFilters = async (req, res) => {
@@ -138,9 +139,21 @@ const createSavedFilter = async (req, res) => {
   }
 };
 
+// Delete saved report filter
+const deleteSavedFilter = async (req, res) => {
+  const result =
+    await deleteSavedReportFilterProcess.deleteSavedReportFilter({
+      filterId: req.params.filterId,
+      userId: req.params.userId
+    });
+
+  return res.status(result.statusCode).json(result);
+};
+
 // Export functions
 module.exports = {
   getAllSavedFilters,
   getSavedFilterById,
-  createSavedFilter
+  createSavedFilter,
+  deleteSavedFilter
 };

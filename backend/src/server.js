@@ -12,6 +12,8 @@ const savedReportFilterRoutes = require("./routes/savedReportFilter.routes");
 const filterValidationRoutes = require("./routes/filterValidation.routes");
 const activityLogRoutes = require("./routes/activityLog.routes");
 const updateSavedFilterProcessRoutes = require("./routes/updateSavedFilterProcess.routes");
+const inventoryReportRoutes = require("./routes/inventoryReport.routes");
+const transactionReportRoutes = require("./routes/transactionReport.routes");
 
 const app = express();
 const PORT = process.env.PORT || 5000;
@@ -40,7 +42,12 @@ app.use("/api/v1/filter-validation", filterValidationRoutes);
 // Activity Log Routes
 app.use("/api/v1/activity-logs", activityLogRoutes);
 
+// Inventory Report Routes
+app.use("/api/v1/inventory-report", inventoryReportRoutes);
+
 app.use("/api/v1/processes/update-saved-filter", updateSavedFilterProcessRoutes);
+
+app.use( "/api/v1/transaction-report", transactionReportRoutes);
 
 // Test endpoint
 app.get("/api/health", (req, res) => {

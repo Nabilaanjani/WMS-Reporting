@@ -13,4 +13,10 @@ router.get("/:filterId", savedReportFilterController.getSavedFilterById);
 // Create new saved report filter
 router.post("/:userId", savedReportFilterController.createSavedFilter);
 
+// Delete saved report filter
+router.delete(
+  "/:filterId/:userId",
+  savedReportFilterController.deleteSavedFilter
+);
+
 module.exports = router;
